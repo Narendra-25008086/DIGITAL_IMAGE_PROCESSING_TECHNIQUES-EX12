@@ -3,9 +3,9 @@
 
 ## Student Details
 
-**Name:** Karnam Pareesh Naidu
+**Name:** NARENDRA KRISHNAN KS
 
-**Registration Number:** 212225230129
+**Registration Number:** 212225240096
 
 **Date:** 06-12-2026
 
