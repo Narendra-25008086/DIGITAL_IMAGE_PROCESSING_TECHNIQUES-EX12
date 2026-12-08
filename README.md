@@ -324,9 +324,10 @@ plt.tight_layout()
 plt.show()
 ~~~
 ## Output:
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
+<img width="1112" height="523" alt="image" src="https://github.com/user-attachments/assets/9f569cbd-f0e8-401c-bd25-cc39e64152d0" />
+<img width="1112" height="523" alt="image" src="https://github.com/user-attachments/assets/2548a517-21b9-41f2-a1d8-b1d0b9f26bd1" />
+<img width="526" height="523" alt="image" src="https://github.com/user-attachments/assets/c2ff3680-afb8-4554-b413-8921d8c7e8aa" />
+
 ## 9. Output
 
 The experiment produces three main sections.
